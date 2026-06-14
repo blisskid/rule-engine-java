@@ -1,0 +1,22 @@
+[
+  {
+    "name": "High Value Order",
+    "description": "If total is greater than 1000, mark as high priority",
+    "priority": 1,
+    "condition": "orderTotal > 1000",
+    "actions": [
+      "System.out.println('Applying high priority to order!')",
+      "orderStatus = 'PRIORITY'"
+    ]
+  },
+  {
+    "name": "Small Order",
+    "description": "If total is less than or equal to 1000, mark as standard",
+    "priority": 2,
+    "condition": "orderTotal <= 1000",
+    "actions": [
+      "System.out.println('Standard order processing...')",
+      "orderStatus = 'STANDARD'"
+    ]
+  }
+]
